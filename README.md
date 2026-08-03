@@ -86,3 +86,13 @@ Unit tests are implemented for `TicketController` using **xUnit** and **Moq**[ci
 cd HelpDesk.Api
 dotnet build
 dotnet run
+
+---
+
+## Screenshot
+
+The project dashboard screenshot (place the image at `assets/helpdesk-dashboard.png`):
+
+![Help Desk Dashboard](assets/helpdesk-dashboard.png)
+
+If the image doesn't display, save the provided screenshot to `assets/helpdesk-dashboard.png` at the repository root.
